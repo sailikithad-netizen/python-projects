@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "kernelspec": {
+      "name": "xpython",
+      "display_name": "Python 3.13 (XPython)",
+      "language": "python"
+    },
+    "language_info": {
+      "codemirror_mode": {
+        "name": "ipython",
+        "version": 3
+      },
+      "file_extension": ".py",
+      "mimetype": "text/x-python",
+      "name": "python",
+      "nbconvert_exporter": "python",
+      "pygments_lexer": "ipython3",
+      "version": "3.13.1"
+    }
+  },
+  "nbformat_minor": 5,
+  "nbformat": 4,
+  "cells": [
+    {
+      "id": "936e9cce-db62-417a-aa7f-8b848f08c0c2",
+      "cell_type": "code",
+      "source": "name=input(\"enter a string:\")\nprint(\"good afternoon\",name)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "enter a string: likitha\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "good afternoon likitha\n"
+        }
+      ],
+      "execution_count": 1
+    },
+    {
+      "id": "ef33cefa-7987-4bb5-9237-7f038591dd2e",
+      "cell_type": "code",
+      "source": "",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    },
+    {
+      "id": "d0fcf460-b397-413f-9848-55630f4ccf69",
+      "cell_type": "code",
+      "source": "name=input(\"enter a string:\")\nif \" \" in name:\n    print(\"double spaces detected:\")\nelse:\n    print(\"double spaces not detected:\")",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "enter a string: hello  world\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "double spaces detected:\n"
+        }
+      ],
+      "execution_count": 4
+    },
+    {
+      "id": "5d4074d8-0831-4b39-af0e-25be3c0bd6ba",
+      "cell_type": "code",
+      "source": "a=(7,0,8,0,0,9)\nprint(a.count(0))",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "3\n"
+        }
+      ],
+      "execution_count": 6
+    },
+    {
+      "id": "b3a254c2-d6d2-4d82-8316-b6adf919fd97",
+      "cell_type": "code",
+      "source": "a=(10,20,50)\na[0]=50\nprint(a)\n",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "ename": "<class 'TypeError'>",
+          "evalue": "'tuple' object does not support item assignment",
+          "traceback": [
+            "\u001b[31m---------------------------------------------------------------------------\u001b[39m",
+            "\u001b[31mTypeError\u001b[39m                                 Traceback (most recent call last)",
+            "\u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[7]\u001b[39m\u001b[32m, line 2\u001b[39m\n\u001b[32m      1\u001b[39m a=(\u001b[32m10\u001b[39m,\u001b[32m20\u001b[39m,\u001b[32m50\u001b[39m)\n\u001b[32m----> \u001b[39m\u001b[32m2\u001b[39m a[\u001b[32m0\u001b[39m]=\u001b[32m50\u001b[39m\n\u001b[32m      3\u001b[39m print(a)\n",
+            "\u001b[31mTypeError\u001b[39m: 'tuple' object does not support item assignment"
+          ],
+          "output_type": "error"
+        }
+      ],
+      "execution_count": 7
+    },
+    {
+      "id": "cae33d36-1cff-454c-9a59-fe19d60350d9",
+      "cell_type": "code",
+      "source": "s={18,'18'}\nprint(s)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "{18, '18'}\n"
+        }
+      ],
+      "execution_count": 10
+    },
+    {
+      "id": "039423c5-0569-4d65-9fd5-90fba2f46e43",
+      "cell_type": "code",
+      "source": "name=input(\"enter a name:\")\ndate=input(\"enter a date:\")\nletter='''\ndear<|name|>\nyour are selected!\n<|date>|\n'''\nletter=letter.replace(\"<|name|>\",name)\nletter=letter.replace(\"<|date|>\",date)\nprint(letter)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "enter a name: liki\nenter a date: 19-12-2026\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "\ndearliki\nyour are selected!\n<|date>|\n\n"
+        }
+      ],
+      "execution_count": 14
+    },
+    {
+      "id": "72ad5177-8cf4-4782-94fc-25506cbfa66b",
+      "cell_type": "code",
+      "source": "name =\"python  is a programming language\"\nprint(name.replace(\"   \",\" \"))\n",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "python  is a programming language\n"
+        }
+      ],
+      "execution_count": 25
+    },
+    {
+      "id": "898fcfd5-37f5-4af8-a67a-dfa351c70f5f",
+      "cell_type": "code",
+      "source": "\nletter = \"Dear Harry\\n\\t this python course is nice.\\n Thanks!\"\nprint(letter)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "Dear Harry\n\t this python course is nice.\n Thanks!\n"
+        }
+      ],
+      "execution_count": 30
+    },
+    {
+      "id": "46e6fd70-a62a-4aa9-8f4d-4ff68e4a31e7",
+      "cell_type": "code",
+      "source": "marks=[]\nfor i in range(6):\n      m=int(input(\"enter your marks:\"))\n      marks.append(m)\n      marks.sort()\n      print(\"marks in sorted order:\",marks)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "enter your marks: 30\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "marks in sorted order: [30]\n"
+        },
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "enter your marks: 20\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "marks in sorted order: [20, 30]\n"
+        },
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "enter your marks: 10\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "marks in sorted order: [10, 20, 30]\n"
+        },
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "enter your marks: 80\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "marks in sorted order: [10, 20, 30, 80]\n"
+        },
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "enter your marks: 90\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "marks in sorted order: [10, 20, 30, 80, 90]\n"
+        },
+        {
+          "output_type": "stream",
+          "name": "stdin",
+          "text": "enter your marks: 100\n"
+        },
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "marks in sorted order: [10, 20, 30, 80, 90, 100]\n"
+        }
+      ],
+      "execution_count": 33
+    },
+    {
+      "id": "acd1440e-4485-4e49-a43d-e9afa91c30ed",
+      "cell_type": "code",
+      "source": "a=[10,20,30,60]\nsum(a)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "execution_count": 34,
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "120"
+          },
+          "metadata": {}
+        }
+      ],
+      "execution_count": 34
+    },
+    {
+      "id": "e16b01c3-ee91-4319-b34b-3782835cdbf2",
+      "cell_type": "code",
+      "source": "s = set()\ns.add(20)\ns.add(20.0)\ns.add('20')\nprint(s)\nprint(len(s))",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "{20, '20'}\n2\n"
+        }
+      ],
+      "execution_count": 35
+    },
+    {
+      "id": "3f694ca1-7f7a-4d25-be54-4ffece8f8791",
+      "cell_type": "code",
+      "source": "",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    }
+  ]
+}
